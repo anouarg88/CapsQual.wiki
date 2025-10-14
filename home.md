@@ -130,6 +130,3 @@ Customize your export with these options:
 ### 6.3 Export Preview
 
 Use the preview feature to review your transcript formatting before exporting. The preview shows an approximation of how the final transcript will appear.
-
-CapsGAT 1.1 - © 2025 Anouâr Gadermann - Published under GNU Public License 3.0
-For support and updates, visit the CapsGAT GitHub repository.
