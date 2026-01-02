@@ -1,6 +1,8 @@
-<img src="https://github.com/user-attachments/assets/4ace6f3c-e8a4-4b86-9cba-d7818ab7468f" width="100" alt="The CapsGAT Cat">
 
-# CapsGAT 1.1 User Manual
+<img width="100" height="100" alt="capsgat_logo" src="https://github.com/user-attachments/assets/db42605d-85e5-4a34-8b44-68df9549486e" />
+
+
+# CapsGAT 1.2 User Manual
 
 
 ## Table of Contents
@@ -103,7 +105,7 @@ Playback Controls:
 * Rewind 5s: PgUp or click ⏪ button
 * Fast Forward 5s: PgDn or click ⏩ button
 * Jump to Time: Use the "Jump" button for precise navigation
-
+* Adjust speed: Use the mouse wheel on the knob, the buttons (center button to reset speed) or the + and - keys to adjust playback speed
 ### 5.4 Additional Audio Features
 
 * Auto-sync to Audio: Automatically highlights the current transcript block during playback (Using audio controls [PgUp/PgDwn] instead of scrolling is recommended)
@@ -113,16 +115,18 @@ Playback Controls:
 ## 6. Exporting Transcripts
 ### 6.1 Export Formats
 
-Generate transcripts in two formats:
+Generate transcripts in these formats:
 
 * HTML: Formatted with CSS styling, closer to the final, publication-ready transcript
 * Plain Text: Simple text format for maximum copy-paste compatibility
+* Subtitle file: An .SRT file containing time stamps and speaker diarization
 
 ### 6.2 Export Options
 
 Customize your export with these options:
 
 * Include Timestamps: Add timecodes to transcript (when available)
+* Include Diarization (Speaker Labels): Choose whether to include speaker labels (only applicable for subtitle exports)
 * Project Title: Include project name as header
 * Project Memo: Include project description
 * Audio File Info: Include source audio file name
