@@ -105,7 +105,8 @@ Playback Controls:
 * Rewind 5s: PgUp or click ⏪ button
 * Fast Forward 5s: PgDn or click ⏩ button
 * Jump to Time: Use the "Jump" button for precise navigation
-* Adjust speed: Use the mouse wheel on the knob, the buttons (center button to reset speed) or the + and - keys to adjust playback speed
+* Adjust speed: Use the mouse wheel on the knob, the buttons or the + and - keys to adjust playback speed (VLC Player needs to be installed for this feature to work!)
+
 ### 5.4 Additional Audio Features
 
 * Auto-sync to Audio: Automatically highlights the current transcript block during playback (Using audio controls [PgUp/PgDwn] instead of scrolling is recommended)
@@ -122,7 +123,7 @@ Generate transcripts in these formats:
 * Plain Text: Simple text format for maximum copy-paste compatibility
 * Subtitle file: An .SRT file containing time stamps and speaker diarization
 
-### 6.3 Transcript Conventions
+### 6.2 Transcript Conventions
 
 Transcript exports can be customized to better suit one of two transcription conventions:
 
@@ -131,7 +132,7 @@ Transcript exports can be customized to better suit one of two transcription con
 
 Please note that choosing one or the other transcription convention does not affect used symbols or transcript content, but only the basic transcript formatting.
 
-### 6.4 Export Options
+### 6.3 Export Options
 
 Customize your export with these options:
 
@@ -141,6 +142,6 @@ Customize your export with these options:
 * Project Memo: Include project description
 * Audio File Info: Include source audio file name
 
-### 6.5 Export Preview
+### 6.4 Export Preview
 
 Use the preview feature to review your transcript formatting before exporting. The preview shows an approximation of how the final transcript will appear.
