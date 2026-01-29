@@ -2,7 +2,7 @@
 <img width="100" height="100" alt="capsgat_logo" src="https://github.com/user-attachments/assets/db42605d-85e5-4a34-8b44-68df9549486e" />
 
 
-# CapsGAT 1.2 User Manual
+# CapsGAT User Manual
 
 
 ## Table of Contents
@@ -117,11 +117,21 @@ Playback Controls:
 
 Generate transcripts in these formats:
 
-* HTML: Formatted with CSS styling, closer to the final, publication-ready transcript
+* HTML: Formatted with CSS styling
+* Word document: A publication-ready .DOC file
 * Plain Text: Simple text format for maximum copy-paste compatibility
 * Subtitle file: An .SRT file containing time stamps and speaker diarization
 
-### 6.2 Export Options
+### 6.3 Transcript Conventions
+
+Transcript exports can be customized to better suit one of two transcription conventions:
+
+* GAT2-Transcription: More commonly used in conversation analysis; each segment takes up a line, a mono-spaced font is used, speaker-labels and line numbering follow GAT2 guidelines.
+* Dresing & Pehl: More commonly used for semantic analysis; segments are arranged by speaker turns.
+
+Please note that choosing one or the other transcription convention does not affect used symbols or transcript content, but only the basic transcript formatting.
+
+### 6.4 Export Options
 
 Customize your export with these options:
 
@@ -131,6 +141,6 @@ Customize your export with these options:
 * Project Memo: Include project description
 * Audio File Info: Include source audio file name
 
-### 6.3 Export Preview
+### 6.5 Export Preview
 
 Use the preview feature to review your transcript formatting before exporting. The preview shows an approximation of how the final transcript will appear.
