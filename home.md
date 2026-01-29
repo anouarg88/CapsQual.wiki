@@ -1,5 +1,6 @@
 
-<img width="100" height="100" alt="capsgat_logo" src="https://github.com/user-attachments/assets/db42605d-85e5-4a34-8b44-68df9549486e" />
+<img width="100" height="100" alt="capsgat_logo" src="https://github.com/user-attachments/assets/19a7fc76-23e8-4397-8811-983c1f56d5e1" />
+
 
 
 # CapsGAT User Manual
