@@ -170,6 +170,6 @@ Customize your export with these options:
 
 
 
-### 6.4 Export Preview
+### 7.4 Export Preview
 
 Use the preview feature to review your transcript formatting before exporting. The preview shows an approximation of how the final transcript will appear.
