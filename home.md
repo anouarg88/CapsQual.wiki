@@ -92,7 +92,7 @@ Keyboard Shortcuts:
 * Custom symbols can be defined in the custom symbol tab. These can also be saved and restored as .JSON files.
 * Custom symbols can also be managed from the menu bar (Edit → Custom Symbols).
 
-## 5. Automatic editing functions
+## 5. Automatic Editing Functions
 
 ### 5.1 Insert pauses for gaps between segments
 
