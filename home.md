@@ -16,9 +16,11 @@
 
 [4. Basic Formatting Functions](#4-basic-formatting-functions)
 
-[5. Audio Functions](#5-audio-functions)
+[5. Automatic Editing Functions](#5-automatic-editing-functions)
 
-[6. Exporting Transcripts](#6-exporting-transcripts)
+[6. Audio Functions](#6-audio-functions)
+
+[7. Exporting Transcripts](#7-exporting-transcripts)
 
 ## 1. Introduction
 ### 1.1 Overview
@@ -88,16 +90,36 @@ Keyboard Shortcuts:
 * Access the symbols dialog with * or the Symbols button.
 * Switch between symbols for GAT2, Dresing & Pehl, TiQ and custom symbol tabs using the [Tab] key.
 * Custom symbols can be defined in the custom symbol tab. These can also be saved and restored as .JSON files.
-* Custom symbols can also be managed from the menu bar (Edit -> Custom Symbols).
+* Custom symbols can also be managed from the menu bar (Edit → Custom Symbols).
 
-## 5. Audio Functions
-### 5.1 Importing Audio
+## 5. Automatic editing functions
+
+### 5.1 Insert pauses for gaps between segments
+
+* Open the dialog from Edit → Modify transcript → Insert pauses for gaps
+* Choose whether to use GAT2, Dresing & Pehl and TiQ style pause symbols.
+* Choose whether pauses should be inserted as separate segments, at the start of segments or both – depending on a custom threshold.
+* Set a threshold for pause notation (e.g., to ignore all pauses under 0.2 seconds).
+* Set a threshold for numeric pause notation (e.g., to use numerals for all pauses larger than 2 seconds).
+
+### 5.2 Strip punctuation
+* To strip the entire transcript of punctuation marks, use Edit → Modify transcript → Strip punctuation.
+* Confirm the dialog to proceed. Note that all punctuation, including from transcription symbols will be removed. 
+* Formatting markers (bold, underline, italic) will not be affected.
+
+### 5.3 Convert to lowercase
+* To change Latin-based transcript to lowercase, use Edit → Modify transcript → Convert to lowercase.
+* Confirm the prompt to proceed. Note that the text will be converted to all lowercase.
+* Non-Latin transcript text as well as textual formatting markers will not be affected.
+
+## 6. Audio Functions
+### 6.1 Importing Audio
 
 Load audio files via File → Import → Audio File. Supported formats: MP3, WAV, OGG, M4A, FLAC.
-### 5.2 Automatic Subtitle Detection
+### 6.2 Automatic Subtitle Detection
 
 When importing audio, CapsQual automatically searches the directory for matching subtitle files (SRT, JSON, TXT, TSV) and offers to import them.
-### 5.3 Audio Controls
+### 6.3 Audio Controls
 
 Playback Controls:
 
@@ -108,14 +130,14 @@ Playback Controls:
 * Play from segment: Press the "Play from segment" button or [Shift]+[Enter] to start playback from the current segment.
 * Adjust speed: Use the mouse wheel on the knob, the buttons or the + and - keys to adjust playback speed (VLC Player needs to be installed for this feature to work!)
 
-### 5.4 Additional Audio Features
+### 6.4 Additional Audio Features
 
 * Auto-sync to Audio: Automatically highlights the current transcript block during playback (Using audio controls [PgUp/PgDwn] instead of scrolling is recommended)
 * Autopause: Automatically pauses audio when opening editing dialogs
 * Progress Tracking: Visual progress bar with time display
 
-## 6. Exporting Transcripts
-### 6.1 Export Formats
+## 7. Exporting Transcripts
+### 7.1 Export Formats
 
 Generate transcripts in these formats:
 
@@ -124,9 +146,9 @@ Generate transcripts in these formats:
 * Plain Text: Simple text format for maximum copy-paste compatibility
 * Subtitle file: An .SRT file containing time stamps and speaker diarization
 
-### 6.2 Transcript Conventions
+### 7.2 Transcript Conventions
 
-Transcript exports can be customized to better suit one of several transcription conventions:
+Transcript exports can be customized to better suit one of several transcription systems:
 
 * GAT2-Transcription: More commonly used in conversation analysis; each segment takes up a line, a mono-spaced font is used, speaker-labels and line numbering follow GAT2 guidelines.
 * Dresing & Pehl: More commonly used for semantic analysis; segments are arranged by speaker turns.
@@ -134,7 +156,7 @@ Transcript exports can be customized to better suit one of several transcription
 
 Please note that choosing transcription conventions does not alter the transcript content, but only the basic transcript formatting. The choice should be based on whichever format best fits the conventions used during transcription.
 
-### 6.3 Export Options
+### 7.3 Export Options
 
 Customize your export with these options:
 
