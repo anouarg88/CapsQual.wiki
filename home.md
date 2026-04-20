@@ -126,7 +126,7 @@ Playback Controls:
 * Play/Pause: [End] or click ▶ or ⏸ button
 * Rewind 5s: [PgUp] or click ⏪ button
 * Fast Forward 5s: [PgDn] or click ⏩ button
-* Jump to Time: Use the "Jump" button or [Ctrl]+[J] for precise navigation 
+* Jump to Time: Click on the time display or press [Ctrl]+[J] to jump to a time in the audio file.
 * Play from segment: Press the "Play from segment" button or [Shift]+[Enter] to start playback from the current segment.
 * Adjust speed: Use the mouse wheel on the knob, the buttons or the + and - keys to adjust playback speed (VLC Player needs to be installed for this feature to work!)
 
